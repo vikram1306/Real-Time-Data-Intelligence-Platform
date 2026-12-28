@@ -40,6 +40,4 @@ Check the loader summary for event and weather counts. The optional [Spark trans
 
 Choose branch `main`, entry point `app.py` and Python 3.12. No database service or secrets are needed.
 
----
 
-Based on [Saras-AI-Institute/Real-Time-Data-Intelligence-Platform](https://github.com/Saras-AI-Institute/Real-Time-Data-Intelligence-Platform).
